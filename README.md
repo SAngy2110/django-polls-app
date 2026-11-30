@@ -123,7 +123,3 @@ mysite—
 - README.md — Project overview, setup guide, step-by-step build documentation, and testing instructions.
 - requirements.txt — Lists the Python dependencies required to run the project (Django and django-debug-toolbar).
 
-Dependencies
-The project dependencies are listed in requirements.txt.
-To install them on another computer, I create a new virtual environment and run:
-python -m pip install -r requirements.txt
