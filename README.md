@@ -125,5 +125,5 @@ mysite—
 
 Dependencies
 The project dependencies are listed in requirements.txt.
-To install them on another computer, create a new virtual environment and run:
+To install them on another computer, I create a new virtual environment and run:
 python -m pip install -r requirements.txt
